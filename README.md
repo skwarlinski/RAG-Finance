@@ -151,4 +151,4 @@ finance-rag/
 ---
 
 *Projekt stworzony jako część portfolio Data Science / AI.*  
-*Autor: Hubert Skwarliński — [LinkedIn](https://www.linkedin.com/in/hubert-skwarlinski-895437368/) | [GitHub](https://github.com/skwarlinski)*
+*Autor: Hubert Skwarliński — [LinkedIn](https://www.linkedin.com/in/skwarlinski/) | [GitHub](https://github.com/skwarlinski)*
