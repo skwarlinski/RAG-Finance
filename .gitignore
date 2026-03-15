@@ -1,6 +1,5 @@
 .env
 .streamlit/secrets.toml
-.streamlit/secrets.toml.template
 __pycache__/
 *.pyc
 *.pkl
