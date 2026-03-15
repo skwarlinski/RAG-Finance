@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=IBM+Plex+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap');
+
+/* ── Base & variables ─────────────────────────────────── */
+:root {
+  --bg:        #0a0c0f;
+  --surface:   #111318;
+  --surface2:  #181b22;
+  --border:    #1e2230;
+  --gold:      #c9a84c;
+  --gold-dim:  #7d6630;
+  --green:     #2dca72;
+  --red:       #e05252;
+  --text:      #d4d8e2;
+  --text-dim:  #6b7280;
+  --accent:    #3b82f6;
+}
+
+/* ── Global overrides ────────────────────────────────── */
+.stApp { background: var(--bg) !important; }
+section[data-testid="stSidebar"] {
+  background: var(--surface) !important;
+  border-right: 1px solid var(--border) !important;
+}
+.stChatInput > div { background: var(--surface2) !important; border: 1px solid var(--border) !important; border-radius: 12px !important; }
+.stChatInput textarea { color: var(--text) !important; font-family: 'DM Sans', sans-serif !important; }
+
+/* ── Sidebar header ──────────────────────────────────── */
+.sidebar-header {
+  display: flex; align-items: center; gap: 10px;
+  padding: 12px 0 4px;
+}
+.logo { font-size: 1.6rem; }
+.logo-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem; font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.02em;
+}
+
+/* ── Main title ──────────────────────────────────────── */
+.main-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.02em;
+  margin: 0.2em 0 0.1em;
+  line-height: 1;
+}
+.main-title .accent { color: var(--gold); }
+.subtitle {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text-dim);
+  font-size: 1rem;
+  margin-bottom: 1.8rem;
+  letter-spacing: 0.03em;
+}
+
+/* ── Empty state ─────────────────────────────────────── */
+.empty-state {
+  margin-top: 3rem;
+  padding: 3rem 2rem;
+  border: 1px dashed var(--border);
+  border-radius: 16px;
+  text-align: center;
+  background: var(--surface);
+}
+.empty-state .empty-icon { font-size: 3.5rem; margin-bottom: 1rem; }
+.empty-state h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--text); font-size: 1.4rem; margin-bottom: 0.6rem;
+}
+.empty-state p { color: var(--text-dim); font-family: 'DM Sans', sans-serif; line-height: 1.7; }
+
+.feature-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 1rem; margin-top: 2rem;
+}
+.feature-card {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  line-height: 1.6;
+  text-align: left;
+}
+.feature-card strong { color: var(--text); display: block; margin-bottom: 0.2rem; }
+
+/* ── Chat hint ───────────────────────────────────────── */
+.chat-hint {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  border-radius: 8px;
+  padding: 0.9rem 1.2rem;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.88rem;
+  color: var(--text-dim);
+  margin-bottom: 1.5rem;
+}
+.chat-hint strong { color: var(--gold); }
+
+/* ── Chat messages ───────────────────────────────────── */
+.stChatMessage {
+  background: var(--surface) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 12px !important;
+  font-family: 'DM Sans', sans-serif !important;
+}
+.stChatMessage p { color: var(--text) !important; line-height: 1.7 !important; }
+
+/* ── Metrics in sidebar ──────────────────────────────── */
+[data-testid="metric-container"] {
+  background: var(--surface2) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 8px !important;
+  padding: 0.6rem 0.8rem !important;
+}
+[data-testid="metric-container"] label { color: var(--text-dim) !important; font-size: 0.75rem !important; }
+[data-testid="metric-container"] [data-testid="metric-value"] {
+  color: var(--gold) !important;
+  font-family: 'IBM Plex Mono', monospace !important;
+  font-size: 1rem !important;
+}
+
+/* ── Buttons ─────────────────────────────────────────── */
+.stButton > button {
+  background: var(--surface2) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 8px !important;
+  font-family: 'DM Sans', sans-serif !important;
+  font-weight: 500 !important;
+  transition: all 0.2s !important;
+}
+.stButton > button:hover {
+  border-color: var(--gold) !important;
+  color: var(--gold) !important;
+}
+
+/* ── Spinner ─────────────────────────────────────────── */
+.stSpinner > div { border-top-color: var(--gold) !important; }
+
+/* ── Expander (sources) ──────────────────────────────── */
+.streamlit-expanderHeader {
+  background: var(--surface2) !important;
+  color: var(--text-dim) !important;
+  border-radius: 6px !important;
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 0.85rem !important;
+}
+
+/* ── Selectbox / slider ──────────────────────────────── */
+.stSelectbox > div > div {
+  background: var(--surface2) !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
+.stSlider [data-baseweb="slider"] [role="slider"] { background: var(--gold) !important; }
+
+/* ── Scrollbar ───────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--gold-dim); }
+
+/* ── Responsive ──────────────────────────────────────── */
+@media (max-width: 768px) {
+  .feature-grid { grid-template-columns: 1fr; }
+}
